@@ -1,5 +1,6 @@
 {
   "name": "ai-summerizer",
+  "description": "An open-source article summarizer that transforms lengthy articles into clear and concise summaries.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
